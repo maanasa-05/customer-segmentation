@@ -1,0 +1,47 @@
+{
+  "features": [
+    "Age",
+    "Annual_Income_k",
+    "Spending_Score",
+    "Purchase_Frequency",
+    "Avg_Order_Value"
+  ],
+  "n_clusters": 5,
+  "optimal_k_elbow": 5,
+  "optimal_k_silhouette": 5,
+  "raw_rows": 262,
+  "cleaned_rows": 250,
+  "removed_outliers": 12,
+  "metrics": {
+    "kmeans_inertia": 114.96986839162932,
+    "kmeans_silhouette": 0.6212200643693035,
+    "kmeans_calinski_harabasz": 604.6853539416103,
+    "kmeans_davies_bouldin": 0.5506388527949386,
+    "hierarchical_silhouette": 0.6191158811748932,
+    "hierarchical_calinski_harabasz": 600.6350559093836,
+    "hierarchical_davies_bouldin": 0.5464478765766306,
+    "kmeans_vs_hierarchical_ari": 0.9800849096794096
+  },
+  "personas": {
+    "0": {
+      "persona": "Young Trendsetters",
+      "strategy": "Engage via social campaigns, flash sales, and flexible payment options."
+    },
+    "1": {
+      "persona": "Affluent Careful Spenders",
+      "strategy": "Target with quality-focused messaging, ROI value, and personalized recommendations."
+    },
+    "2": {
+      "persona": "Budget-Conscious Shoppers",
+      "strategy": "Promote discount vouchers, seasonal deals, and value packs."
+    },
+    "3": {
+      "persona": "VIP High-Value Loyalists",
+      "strategy": "Offer exclusive loyalty perks, early access, and premium bundles."
+    },
+    "4": {
+      "persona": "Balanced Mainstream Shoppers",
+      "strategy": "Maintain retention via periodic promotions and tailored product digests."
+    }
+  }
+}

@@ -1,0 +1,251 @@
+CustomerID,Gender,Age,Annual_Income_k,Spending_Score,Purchase_Frequency,Avg_Order_Value,KMeans_Cluster,Hierarchical_Cluster,Persona
+1001,Male,66,16.9,17.0,4,38.73,2,1,Budget-Conscious Shoppers
+1002,Male,60,29.2,22.5,5,52.7,2,1,Budget-Conscious Shoppers
+1003,Female,25,60.6,48.3,11,124.15,4,4,Balanced Mainstream Shoppers
+1004,Male,38,58.3,44.5,9,108.61,4,4,Balanced Mainstream Shoppers
+1005,Female,50,88.9,18.3,4,174.23,1,0,Affluent Careful Spenders
+1006,Male,19,34.1,78.6,16,71.17,0,3,Young Trendsetters
+1007,Female,38,43.7,50.2,11,113.92,4,4,Balanced Mainstream Shoppers
+1009,Male,34,78.4,73.2,19,195.42,3,2,VIP High-Value Loyalists
+1010,Male,30,26.6,76.9,15,77.99,0,3,Young Trendsetters
+1011,Female,32,80.8,82.9,18,186.57,3,2,VIP High-Value Loyalists
+1012,Female,49,29.8,18.8,1,44.73,2,1,Budget-Conscious Shoppers
+1013,Male,27,89.4,84.7,19,216.33,3,2,VIP High-Value Loyalists
+1014,Male,51,25.6,16.6,3,52.29,2,1,Budget-Conscious Shoppers
+1015,Male,44,48.1,42.3,12,95.43,4,4,Balanced Mainstream Shoppers
+1017,Female,45,73.0,30.3,4,162.37,1,0,Affluent Careful Spenders
+1018,Male,30,82.7,73.7,19,198.19,3,2,VIP High-Value Loyalists
+1019,Female,51,26.7,18.5,6,34.11,2,1,Budget-Conscious Shoppers
+1020,Male,43,102.6,21.2,5,166.2,1,0,Affluent Careful Spenders
+1021,Male,25,27.9,84.6,16,68.07,0,3,Young Trendsetters
+1022,Male,25,30.4,84.5,14,77.93,0,3,Young Trendsetters
+1023,Male,32,74.5,77.1,15,252.58,3,2,VIP High-Value Loyalists
+1024,Male,51,30.3,15.3,1,39.25,2,1,Budget-Conscious Shoppers
+1025,Female,23,26.0,88.1,16,96.57,0,3,Young Trendsetters
+1026,Female,39,53.1,51.6,10,104.33,4,4,Balanced Mainstream Shoppers
+1027,Female,36,88.3,24.8,8,186.19,1,0,Affluent Careful Spenders
+1028,Female,45,83.7,26.5,6,172.03,1,0,Affluent Careful Spenders
+1029,Female,51,92.3,16.1,5,116.9,1,0,Affluent Careful Spenders
+1030,Female,35,93.3,84.5,22,192.46,3,2,VIP High-Value Loyalists
+1031,Male,29,86.4,92.6,18,225.55,3,2,VIP High-Value Loyalists
+1032,Female,36,54.5,51.8,9,93.39,4,4,Balanced Mainstream Shoppers
+1033,Female,58,33.4,21.0,3,59.16,2,1,Budget-Conscious Shoppers
+1034,Female,18,36.1,85.3,16,74.39,0,3,Young Trendsetters
+1035,Female,29,94.7,79.0,16,207.32,3,2,VIP High-Value Loyalists
+1036,Male,38,55.5,52.4,12,135.09,4,4,Balanced Mainstream Shoppers
+1037,Female,44,101.3,15.0,5,144.02,1,0,Affluent Careful Spenders
+1038,Male,52,22.4,26.6,3,46.24,2,1,Budget-Conscious Shoppers
+1039,Female,62,22.2,26.4,3,52.93,2,1,Budget-Conscious Shoppers
+1040,Female,37,91.9,75.9,22,196.92,3,2,VIP High-Value Loyalists
+1041,Male,62,15.0,26.0,4,63.29,2,1,Budget-Conscious Shoppers
+1042,Female,27,79.8,78.1,17,195.57,3,2,VIP High-Value Loyalists
+1043,Female,25,30.9,77.0,11,62.01,0,3,Young Trendsetters
+1044,Female,49,97.2,11.1,6,156.56,1,0,Affluent Careful Spenders
+1045,Female,33,85.0,81.0,19,202.64,3,2,VIP High-Value Loyalists
+1046,Male,38,64.5,43.6,11,149.23,4,4,Balanced Mainstream Shoppers
+1047,Male,53,19.4,27.8,4,47.47,2,1,Budget-Conscious Shoppers
+1048,Female,33,87.4,83.6,22,180.66,3,2,VIP High-Value Loyalists
+1049,Male,45,76.4,25.6,6,131.82,1,0,Affluent Careful Spenders
+1050,Male,20,23.5,73.3,17,78.03,0,3,Young Trendsetters
+1051,Female,47,15.0,21.7,5,46.2,2,1,Budget-Conscious Shoppers
+1052,Female,35,60.9,49.8,8,105.98,4,4,Balanced Mainstream Shoppers
+1053,Female,26,26.4,77.2,16,75.14,0,3,Young Trendsetters
+1054,Female,38,51.6,53.4,11,92.7,4,4,Balanced Mainstream Shoppers
+1055,Female,20,27.1,85.1,17,75.53,0,3,Young Trendsetters
+1056,Male,54,96.0,17.9,6,155.44,1,0,Affluent Careful Spenders
+1057,Male,57,23.6,31.1,1,55.62,2,1,Budget-Conscious Shoppers
+1058,Male,48,82.7,8.0,6,149.93,1,0,Affluent Careful Spenders
+1059,Female,34,87.2,76.1,18,208.11,3,2,VIP High-Value Loyalists
+1060,Male,43,96.9,17.6,9,132.95,1,0,Affluent Careful Spenders
+1061,Male,28,15.2,73.4,19,61.33,0,3,Young Trendsetters
+1062,Female,34,56.3,54.8,8,106.65,4,4,Balanced Mainstream Shoppers
+1063,Female,55,19.9,19.5,2,53.27,2,1,Budget-Conscious Shoppers
+1064,Female,53,90.9,13.8,6,153.49,1,0,Affluent Careful Spenders
+1065,Female,37,53.6,42.2,10,106.79,4,4,Balanced Mainstream Shoppers
+1066,Male,34,76.4,77.1,17,198.89,3,2,VIP High-Value Loyalists
+1067,Female,25,26.3,79.9,16,68.95,0,3,Young Trendsetters
+1068,Female,20,25.3,82.3,18,77.43,0,3,Young Trendsetters
+1069,Male,58,20.7,12.6,3,48.91,2,1,Budget-Conscious Shoppers
+1070,Female,49,109.8,17.9,5,152.03,1,0,Affluent Careful Spenders
+1071,Male,29,30.6,77.2,10,73.19,0,3,Young Trendsetters
+1072,Female,28,66.3,44.3,9,118.18,4,4,Balanced Mainstream Shoppers
+1073,Male,25,28.9,83.6,17,60.07,0,3,Young Trendsetters
+1074,Female,31,57.4,50.7,13,135.36,4,4,Balanced Mainstream Shoppers
+1075,Female,32,70.4,18.9,8,129.64,4,0,Balanced Mainstream Shoppers
+1076,Female,22,31.1,64.9,19,86.95,0,3,Young Trendsetters
+1077,Female,54,50.9,51.8,11,107.47,4,4,Balanced Mainstream Shoppers
+1078,Female,41,76.4,19.2,6,151.93,1,0,Affluent Careful Spenders
+1079,Male,60,21.6,21.8,5,44.93,2,1,Budget-Conscious Shoppers
+1080,Female,20,20.5,82.0,17,66.05,0,3,Young Trendsetters
+1081,Female,22,27.6,78.6,16,67.46,0,3,Young Trendsetters
+1082,Female,41,83.0,28.0,9,147.61,1,0,Affluent Careful Spenders
+1083,Female,33,89.3,74.9,18,247.54,3,2,VIP High-Value Loyalists
+1084,Female,23,27.3,74.9,17,73.53,0,3,Young Trendsetters
+1086,Female,36,57.9,59.9,11,126.13,4,4,Balanced Mainstream Shoppers
+1087,Female,22,22.5,79.6,20,79.55,0,3,Young Trendsetters
+1088,Male,25,28.8,74.1,14,87.31,0,3,Young Trendsetters
+1090,Male,34,91.2,11.1,7,157.13,1,0,Affluent Careful Spenders
+1091,Male,30,80.5,81.7,13,205.09,3,2,VIP High-Value Loyalists
+1092,Female,35,60.3,58.1,12,115.12,4,4,Balanced Mainstream Shoppers
+1093,Male,33,49.8,49.4,11,99.4,4,4,Balanced Mainstream Shoppers
+1094,Female,56,22.7,17.6,4,69.13,2,1,Budget-Conscious Shoppers
+1095,Female,25,29.3,75.4,10,78.06,0,3,Young Trendsetters
+1096,Female,41,91.7,79.7,21,180.73,3,2,VIP High-Value Loyalists
+1097,Female,45,99.1,23.1,6,106.64,1,0,Affluent Careful Spenders
+1098,Male,21,19.5,79.9,18,72.58,0,3,Young Trendsetters
+1099,Male,39,53.1,48.4,11,112.24,4,4,Balanced Mainstream Shoppers
+1100,Female,26,19.3,73.7,16,87.71,0,3,Young Trendsetters
+1101,Female,47,81.0,24.5,3,158.45,1,0,Affluent Careful Spenders
+1102,Female,42,55.7,51.2,11,111.79,4,4,Balanced Mainstream Shoppers
+1103,Female,39,79.4,9.0,7,168.14,1,0,Affluent Careful Spenders
+1104,Female,52,35.7,28.3,4,39.68,2,1,Budget-Conscious Shoppers
+1105,Male,43,54.1,52.6,9,116.54,4,4,Balanced Mainstream Shoppers
+1106,Male,31,80.4,82.8,16,218.7,3,2,VIP High-Value Loyalists
+1107,Female,29,88.1,87.0,15,206.75,3,2,VIP High-Value Loyalists
+1108,Male,25,91.5,76.2,20,205.24,3,2,VIP High-Value Loyalists
+1109,Female,31,93.9,79.1,20,190.26,3,2,VIP High-Value Loyalists
+1110,Female,30,88.2,84.3,21,217.04,3,2,VIP High-Value Loyalists
+1111,Female,43,45.8,29.9,11,121.13,4,4,Balanced Mainstream Shoppers
+1112,Female,25,15.9,78.9,13,59.37,0,3,Young Trendsetters
+1113,Male,25,31.5,78.4,18,60.0,0,3,Young Trendsetters
+1114,Male,33,80.0,81.2,17,246.74,3,2,VIP High-Value Loyalists
+1115,Female,20,19.5,72.1,11,78.74,0,3,Young Trendsetters
+1116,Male,47,90.5,22.0,7,145.13,1,0,Affluent Careful Spenders
+1117,Female,29,54.0,44.5,6,102.22,4,4,Balanced Mainstream Shoppers
+1119,Male,47,102.5,15.8,7,133.09,1,0,Affluent Careful Spenders
+1120,Male,21,18.3,76.6,15,85.73,0,3,Young Trendsetters
+1121,Female,37,57.5,47.7,10,154.33,4,4,Balanced Mainstream Shoppers
+1122,Female,47,93.9,27.9,7,156.77,1,0,Affluent Careful Spenders
+1123,Female,61,33.7,29.7,4,42.02,2,1,Budget-Conscious Shoppers
+1124,Female,40,28.1,25.4,4,57.42,2,1,Budget-Conscious Shoppers
+1125,Female,55,94.7,14.7,7,185.27,1,0,Affluent Careful Spenders
+1126,Male,41,48.5,52.2,11,121.23,4,4,Balanced Mainstream Shoppers
+1127,Female,31,89.9,87.6,19,213.11,3,2,VIP High-Value Loyalists
+1128,Male,54,23.9,14.8,5,35.15,2,1,Budget-Conscious Shoppers
+1129,Female,40,53.6,47.3,11,117.1,4,4,Balanced Mainstream Shoppers
+1130,Male,35,98.4,75.8,22,216.83,3,2,VIP High-Value Loyalists
+1132,Male,22,25.4,77.7,12,78.28,0,3,Young Trendsetters
+1133,Male,31,93.5,84.1,18,214.56,3,2,VIP High-Value Loyalists
+1134,Male,47,19.4,18.7,5,31.22,2,1,Budget-Conscious Shoppers
+1135,Female,24,28.2,81.8,17,91.31,0,3,Young Trendsetters
+1136,Male,33,56.9,52.1,9,116.55,4,4,Balanced Mainstream Shoppers
+1137,Male,39,55.0,52.5,12,118.41,4,4,Balanced Mainstream Shoppers
+1138,Male,42,96.5,26.4,3,163.66,1,0,Affluent Careful Spenders
+1139,Female,31,89.9,77.6,15,204.67,3,2,VIP High-Value Loyalists
+1140,Female,55,88.7,12.2,6,168.37,1,0,Affluent Careful Spenders
+1141,Female,36,58.2,45.9,10,121.37,4,4,Balanced Mainstream Shoppers
+1142,Female,51,25.1,26.8,3,32.67,2,1,Budget-Conscious Shoppers
+1143,Female,32,84.2,83.9,18,167.05,3,2,VIP High-Value Loyalists
+1146,Female,26,85.1,72.0,18,244.57,3,2,VIP High-Value Loyalists
+1147,Female,28,55.4,50.0,11,116.66,4,4,Balanced Mainstream Shoppers
+1148,Male,34,85.5,76.4,19,204.25,3,2,VIP High-Value Loyalists
+1149,Female,19,28.9,65.4,11,79.7,0,3,Young Trendsetters
+1150,Male,38,85.3,87.9,15,202.48,3,2,VIP High-Value Loyalists
+1151,Female,34,57.9,52.1,10,101.62,4,4,Balanced Mainstream Shoppers
+1152,Male,59,19.1,17.2,4,68.59,2,1,Budget-Conscious Shoppers
+1153,Male,26,26.4,84.2,16,77.61,0,3,Young Trendsetters
+1154,Male,51,88.7,11.1,6,131.9,1,0,Affluent Careful Spenders
+1155,Male,26,23.7,74.1,13,73.41,0,3,Young Trendsetters
+1156,Male,19,26.0,78.7,13,75.47,0,3,Young Trendsetters
+1157,Female,44,27.5,19.1,4,47.46,2,1,Budget-Conscious Shoppers
+1158,Female,47,24.2,29.9,5,61.9,2,1,Budget-Conscious Shoppers
+1159,Female,50,91.7,19.6,8,176.16,1,0,Affluent Careful Spenders
+1160,Male,48,25.4,24.5,4,49.78,2,1,Budget-Conscious Shoppers
+1161,Male,55,98.5,15.9,4,161.79,1,0,Affluent Careful Spenders
+1162,Male,31,86.1,81.8,16,210.0,3,2,VIP High-Value Loyalists
+1163,Female,31,63.6,48.6,10,99.99,4,4,Balanced Mainstream Shoppers
+1164,Male,36,57.3,40.5,10,97.62,4,4,Balanced Mainstream Shoppers
+1165,Male,35,83.8,76.6,21,230.25,3,2,VIP High-Value Loyalists
+1166,Male,20,26.3,74.6,15,53.56,0,3,Young Trendsetters
+1167,Female,42,49.8,33.9,10,122.6,4,4,Balanced Mainstream Shoppers
+1168,Female,35,91.2,88.4,18,268.1,3,2,VIP High-Value Loyalists
+1169,Female,38,62.2,57.2,10,117.53,4,4,Balanced Mainstream Shoppers
+1170,Male,29,60.2,47.3,11,111.13,4,4,Balanced Mainstream Shoppers
+1171,Female,42,86.1,22.4,10,188.16,1,0,Affluent Careful Spenders
+1172,Female,35,88.6,87.0,17,219.43,3,2,VIP High-Value Loyalists
+1173,Female,52,25.3,31.3,5,47.86,2,1,Budget-Conscious Shoppers
+1174,Female,28,89.8,79.3,18,208.05,3,2,VIP High-Value Loyalists
+1175,Female,45,86.0,22.2,6,164.46,1,0,Affluent Careful Spenders
+1177,Female,38,67.4,57.5,11,135.61,4,4,Balanced Mainstream Shoppers
+1178,Male,35,100.8,81.1,18,211.06,3,2,VIP High-Value Loyalists
+1179,Male,26,19.9,69.8,15,70.18,0,3,Young Trendsetters
+1180,Female,38,54.0,56.1,6,133.47,4,4,Balanced Mainstream Shoppers
+1181,Male,34,93.0,78.2,18,192.94,3,2,VIP High-Value Loyalists
+1182,Female,28,25.9,95.5,16,61.88,0,3,Young Trendsetters
+1183,Male,37,97.2,21.2,7,176.11,1,0,Affluent Careful Spenders
+1184,Female,22,30.9,86.8,19,90.45,0,3,Young Trendsetters
+1185,Male,45,30.4,28.0,3,46.22,2,1,Budget-Conscious Shoppers
+1186,Female,51,21.0,26.7,4,34.37,2,1,Budget-Conscious Shoppers
+1187,Male,47,19.1,21.3,6,53.77,2,1,Budget-Conscious Shoppers
+1188,Female,33,94.7,74.3,18,241.47,3,2,VIP High-Value Loyalists
+1189,Female,40,47.3,62.3,9,120.76,4,4,Balanced Mainstream Shoppers
+1190,Female,39,103.6,11.7,6,164.65,1,0,Affluent Careful Spenders
+1191,Female,36,74.2,74.9,17,182.5,3,2,VIP High-Value Loyalists
+1192,Female,56,35.8,22.4,5,73.1,2,1,Budget-Conscious Shoppers
+1193,Female,30,85.1,85.8,17,216.31,3,2,VIP High-Value Loyalists
+1194,Female,42,61.9,42.5,8,114.16,4,4,Balanced Mainstream Shoppers
+1195,Male,39,31.0,16.0,3,54.28,2,1,Budget-Conscious Shoppers
+1196,Female,21,40.7,84.1,15,74.04,0,3,Young Trendsetters
+1197,Male,48,78.0,22.6,7,145.84,1,0,Affluent Careful Spenders
+1198,Male,49,101.1,22.8,8,143.06,1,0,Affluent Careful Spenders
+1199,Female,53,22.6,18.2,1,54.66,2,1,Budget-Conscious Shoppers
+1200,Male,50,23.6,22.6,5,59.16,2,1,Budget-Conscious Shoppers
+1201,Female,47,94.5,13.6,7,180.66,1,0,Affluent Careful Spenders
+1202,Male,29,84.9,80.7,21,234.12,3,2,VIP High-Value Loyalists
+1203,Female,29,91.8,94.0,15,188.75,3,2,VIP High-Value Loyalists
+1204,Male,52,92.3,25.0,5,167.83,1,0,Affluent Careful Spenders
+1205,Female,50,21.4,11.2,3,42.68,2,1,Budget-Conscious Shoppers
+1206,Female,28,36.3,73.3,13,79.14,0,3,Young Trendsetters
+1207,Male,29,84.6,69.2,17,174.85,3,2,VIP High-Value Loyalists
+1208,Male,33,50.5,58.9,8,112.85,4,4,Balanced Mainstream Shoppers
+1209,Male,49,90.1,20.6,7,142.54,1,0,Affluent Careful Spenders
+1210,Male,53,28.1,17.2,5,37.08,2,1,Budget-Conscious Shoppers
+1211,Male,26,29.6,73.7,17,88.2,0,3,Young Trendsetters
+1212,Male,51,25.9,24.0,4,54.12,2,1,Budget-Conscious Shoppers
+1213,Female,44,22.4,19.3,4,58.62,2,1,Budget-Conscious Shoppers
+1214,Male,47,93.3,6.0,5,154.65,1,0,Affluent Careful Spenders
+1215,Male,50,85.1,24.9,9,147.05,1,0,Affluent Careful Spenders
+1216,Male,23,22.8,82.5,12,75.72,0,3,Young Trendsetters
+1217,Female,35,76.6,23.2,8,124.17,4,0,Balanced Mainstream Shoppers
+1218,Male,41,24.7,32.1,4,54.39,2,1,Budget-Conscious Shoppers
+1219,Female,35,63.2,55.1,9,135.23,4,4,Balanced Mainstream Shoppers
+1220,Male,52,29.1,25.7,6,77.11,2,1,Budget-Conscious Shoppers
+1221,Female,32,64.9,54.0,11,115.87,4,4,Balanced Mainstream Shoppers
+1222,Female,35,91.6,99.0,22,199.41,3,2,VIP High-Value Loyalists
+1223,Male,51,18.0,25.1,4,59.67,2,1,Budget-Conscious Shoppers
+1224,Male,39,37.4,32.4,1,45.9,2,1,Budget-Conscious Shoppers
+1225,Male,52,27.8,25.4,4,56.58,2,1,Budget-Conscious Shoppers
+1226,Female,38,51.3,49.4,7,130.85,4,4,Balanced Mainstream Shoppers
+1227,Female,43,92.0,19.3,8,203.57,1,0,Affluent Careful Spenders
+1228,Male,52,24.4,22.2,2,54.69,2,1,Budget-Conscious Shoppers
+1229,Female,34,98.9,74.6,15,251.86,3,2,VIP High-Value Loyalists
+1230,Female,41,93.7,16.8,5,150.3,1,0,Affluent Careful Spenders
+1231,Male,35,77.4,78.3,20,188.06,3,2,VIP High-Value Loyalists
+1232,Female,39,92.0,18.4,6,150.22,1,0,Affluent Careful Spenders
+1233,Female,52,16.5,29.7,6,44.39,2,1,Budget-Conscious Shoppers
+1234,Female,39,51.3,46.1,10,95.72,4,4,Balanced Mainstream Shoppers
+1236,Male,43,57.7,41.6,10,112.88,4,4,Balanced Mainstream Shoppers
+1237,Male,39,58.5,53.5,10,109.28,4,4,Balanced Mainstream Shoppers
+1238,Male,26,37.2,87.2,15,64.86,0,3,Young Trendsetters
+1239,Female,33,83.2,94.8,18,214.64,3,2,VIP High-Value Loyalists
+1240,Male,36,55.6,52.5,9,112.14,4,4,Balanced Mainstream Shoppers
+1241,Female,49,25.5,23.8,5,53.53,2,1,Budget-Conscious Shoppers
+1243,Female,34,84.6,90.8,22,260.35,3,2,VIP High-Value Loyalists
+1244,Male,55,93.1,18.9,6,184.55,1,0,Affluent Careful Spenders
+1245,Female,23,31.9,79.4,19,69.23,0,3,Young Trendsetters
+1246,Female,22,27.1,78.4,14,62.0,0,3,Young Trendsetters
+1247,Male,40,61.3,48.0,11,102.97,4,4,Balanced Mainstream Shoppers
+1248,Male,25,30.4,85.4,13,75.14,0,3,Young Trendsetters
+1249,Male,48,91.9,18.0,5,141.85,1,0,Affluent Careful Spenders
+1250,Male,21,22.4,89.7,17,72.57,0,3,Young Trendsetters
+1251,Female,38,83.2,16.4,6,171.47,1,0,Affluent Careful Spenders
+1252,Male,54,20.3,21.7,6,42.39,2,1,Budget-Conscious Shoppers
+1253,Male,51,97.3,16.4,6,184.04,1,0,Affluent Careful Spenders
+1254,Male,48,22.0,14.9,2,58.77,2,1,Budget-Conscious Shoppers
+1255,Male,51,27.8,25.4,4,48.76,2,1,Budget-Conscious Shoppers
+1256,Male,29,38.3,86.2,13,81.13,0,3,Young Trendsetters
+1258,Female,33,76.4,79.5,16,184.25,3,2,VIP High-Value Loyalists
+1259,Male,32,62.0,51.3,9,121.06,4,4,Balanced Mainstream Shoppers
+1260,Female,39,97.2,28.1,5,189.32,1,0,Affluent Careful Spenders
+1261,Male,28,34.8,82.7,17,79.76,0,3,Young Trendsetters
+1262,Female,21,24.9,71.4,12,91.21,0,3,Young Trendsetters
